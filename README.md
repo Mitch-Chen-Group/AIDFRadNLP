@@ -1,5 +1,6 @@
 # AIDFRadNLP
 End-to-end pipeline for batch processing radiology reports using OpenAI API
+
 Tested on Windows 11, Ubuntu 20.04 and OSX
 
 Mitch Chen v1.4
