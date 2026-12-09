@@ -6,6 +6,7 @@ Tested on Windows 11, Ubuntu 20.04 and OSX
 Mitch Chen v1.4
 
 Updated 2026.12.09
+
 License: CC-A-NC-SA 4.0
 
 ## Usage instructions
