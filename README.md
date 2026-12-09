@@ -1,11 +1,10 @@
 # AIDFRadNLP
 End-to-end pipeline for batch processing radiology reports using OpenAI API
-
 Tested on Windows 11, Ubuntu 20.04 and OSX
 
-Mitch Chen v1.3
+Mitch Chen v1.4
 
-Updated 2026.07.22
+Updated 2026.12.09
 License: CC-A-NC-SA 4.0
 
 ## Usage instructions
@@ -40,7 +39,6 @@ echo $OPENAI_API_KEY
 ```
 
 ### 6. Choose model to use: rad_nlp_pipeline_v3.py (MODEL_LLM = "gpt-5.1")
-rad_nlp_pipeline.py (MODEL_LLM = "gpt-5.1")
 
 ### 7. Run pipeline 
 
